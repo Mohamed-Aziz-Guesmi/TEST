@@ -1,0 +1,5 @@
+period_id,electricity_price_dt_kwh,max_parallel_maintenance
+T1,0.3,1
+T2,0.3,1
+T3,0.3,1
+T4,0.3,1

@@ -1,0 +1,79 @@
+{
+  "status": "optimal",
+  "message": "Référence analytique pour les tests, non exécutée dans Gurobi.",
+  "objective_value": 14,
+  "maintenance": [
+    {
+      "server_id": "S1",
+      "period_id": "T1",
+      "in_maintenance": 0,
+      "available": 1
+    },
+    {
+      "server_id": "S1",
+      "period_id": "T2",
+      "in_maintenance": 0,
+      "available": 1
+    },
+    {
+      "server_id": "S1",
+      "period_id": "T3",
+      "in_maintenance": 1,
+      "available": 0
+    },
+    {
+      "server_id": "S1",
+      "period_id": "T4",
+      "in_maintenance": 1,
+      "available": 0
+    },
+    {
+      "server_id": "S2",
+      "period_id": "T1",
+      "in_maintenance": 0,
+      "available": 1
+    },
+    {
+      "server_id": "S2",
+      "period_id": "T2",
+      "in_maintenance": 0,
+      "available": 1
+    },
+    {
+      "server_id": "S2",
+      "period_id": "T3",
+      "in_maintenance": 0,
+      "available": 1
+    },
+    {
+      "server_id": "S2",
+      "period_id": "T4",
+      "in_maintenance": 0,
+      "available": 1
+    },
+    {
+      "server_id": "S3",
+      "period_id": "T1",
+      "in_maintenance": 0,
+      "available": 1
+    },
+    {
+      "server_id": "S3",
+      "period_id": "T2",
+      "in_maintenance": 0,
+      "available": 1
+    },
+    {
+      "server_id": "S3",
+      "period_id": "T3",
+      "in_maintenance": 0,
+      "available": 1
+    },
+    {
+      "server_id": "S3",
+      "period_id": "T4",
+      "in_maintenance": 0,
+      "available": 1
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+workload_id,period_id,cpu_demand
+W1,T1,12
+W2,T1,8
+W1,T2,7
+W2,T2,5
+W1,T3,5
+W2,T3,3
+W1,T4,4
+W2,T4,2

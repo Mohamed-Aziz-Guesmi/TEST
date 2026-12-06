@@ -1,0 +1,7 @@
+server_id,workload_id,penalty
+S1,W1,0
+S1,W2,2
+S2,W1,1
+S2,W2,0
+S3,W1,2
+S3,W2,1

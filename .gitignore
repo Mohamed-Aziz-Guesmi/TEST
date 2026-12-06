@@ -1,0 +1,25 @@
+# Environnements virtuels Python
+.venv/
+.venv_desktop/
+desktop/.venv/
+desktop/.venv_desktop/
+venv/
+
+# Caches Python & tests
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node.js (le bundle compilé desktop/dist/ est volontairement versionné pour exécution sans Node)
+desktop/frontend/node_modules/
+
+# Fichiers temporaires / OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+gurobi.log

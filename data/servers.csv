@@ -1,0 +1,4 @@
+server_id,cpu_capacity,idle_power_w,max_power_w,maintenance_periods
+S1,8,40,80,2
+S2,8,60,124,0
+S3,8,90,186,0
